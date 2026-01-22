@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LAND FIT | Servicios</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!--Support Modal-->
+  <div class="modal" id="supportModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="supportTitle">
+      <div class="modal-head">
+        <h3 id="supportTitle">Soporte</h3>
+        <button class="icon-btn" type="button" aria-label="Cerrar" data-close-modal>✕</button>
+      </div>
+
+      <p class="modal-sub">Déjanos tu mensaje y te contactamos lo antes posible.</p>
+
+      <form class="form form--compact">
+        <label for="s-nombre">Nombre</label>
+        <input id="s-nombre" type="text" placeholder="Tu nombre" required />
+
+        <label for="s-correo">Correo</label>
+        <input id="s-correo" type="email" placeholder="tucorreo@email.com" required />
+
+        <label for="s-mensaje">Mensaje</label>
+        <textarea id="s-mensaje" rows="4" placeholder="¿En qué te ayudamos?" required></textarea>
+
+        <button class="btn primary" type="submit">Enviar</button>
+      </form>
+
+      <p class="modal-note">Horario de atención: L–V 9:00–18:00</p>
+    </div>
+  </div>
+
+  <header class="header">
+    <nav class="nav">
+      <a class="brand" href="index.html" aria-label="Ir a inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">LAND <strong>FIT</strong></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" data-nav-toggle>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-links" data-nav-links>
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="index.html#instalaciones" class="nav-link">Instalaciones</a></li>
+        <li><a href="index.html#horarios" class="nav-link">Horarios</a></li>
+        <li><a href="servicios.html" class="nav-link" aria-current="page">Servicios</a></li>
+        <li><a href="index.html#planes" class="nav-link">Planes</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-link nav-support" type="button" data-open-support>Soporte</button>
+        <a class="nav-cta" href="#lead">Inscribirme</a>
+      </div>
+    </nav>
+
+    <main class="hero hero--compact" id="top">
+      <div class="hero-left">
+        <p class="pill">Servicios • Coach • Instalaciones</p>
+
+        <h1 class="hero-title hero-title--sm">
+          Servicios <span class="accent">Premium</span> para
+          <br /><span class="muted">Resultados Reales</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Selecciona tu enfoque y revisa la metodología. Entrena con estructura, seguimiento y progresión.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#catalogo">Ver catálogo</a>
+          <a class="btn ghost" href="#metodologia">Metodología</a>
+          <button class="btn ghost" type="button" data-open-support>Soporte</button>
+        </div>
+
+        <div class="stats stats--3">
+          <div class="stat">
+            <p class="stat-value">4</p>
+            <p class="stat-label">Rutas de entrenamiento</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">1:1</p>
+            <p class="stat-label">Coaching disponible</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">12</p>
+            <p class="stat-label">Semanas de progresión</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card hero-card--short">
+          <img
+            class="hero-img"
+            src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1400&q=70"
+            alt="Entrenamiento en gimnasio con equipo profesional"
+          />
+          <div class="hero-ring" aria-hidden="true"></div>
+          <div class="hero-badge">
+            <p class="badge-title">Evaluación Inicial</p>
+            <p class="badge-sub">Objetivo + plan + métricas</p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </header>
+
+  <!--Catálogo-->
+  <section id="catalogo" class="section">
+    <div class="section-head">
+      <h2 class="section-title">Catálogo de <span class="accent">Servicios</span></h2>
+      <p class="section-subtitle">Elige el plan ideal y consulta detalles sin salir de la página.</p>
+    </div>
+
+    <div class="cards cards--2">
+      <article class="card card--big">
+        <div class="card-overlay" aria-hidden="true"></div>
+        <h3>Pérdida de grasa</h3>
+        <p>Recomposición corporal: fuerza + acondicionamiento sin perder rendimiento.</p>
+
+        <ul class="card-list">
+          <li>4–5 días/semana</li>
+          <li>Progresión por bloques</li>
+          <li>Hábitos y adherencia</li>
+        </ul>
+
+        <div class="card-actions">
+          <a class="btn ghost" href="#detalle-grasa">Detalles</a>
+          <a class="btn primary" href="#lead">Quiero este plan</a>
+        </div>
+      </article>
+
+      <article class="card card--big">
+        <div class="card-overlay" aria-hidden="true"></div>
+        <h3>Hipertrofia</h3>
+        <p>Volumen, técnica y sobrecarga progresiva con control de intensidad.</p>
+
+        <ul class="card-list">
+          <li>Split torso/pierna</li>
+          <li>Series efectivas</li>
+          <li>Revisión mensual</li>
+        </ul>
+
+        <div class="card-actions">
+          <a class="btn ghost" href="#detalle-hipertrofia">Detalles</a>
+          <a class="btn primary" href="#lead">Quiero este plan</a>
+        </div>
+      </article>
+
+      <article class="card card--big">
+        <div class="card-overlay" aria-hidden="true"></div>
+        <h3>Funcional</h3>
+        <p>Movilidad, potencia y rendimiento para sentirte y verte mejor.</p>
+
+        <ul class="card-list">
+          <li>Movilidad + fuerza</li>
+          <li>Trabajo atlético</li>
+          <li>Mejoras medibles</li>
+        </ul>
+
+        <div class="card-actions">
+          <a class="btn ghost" href="#detalle-funcional">Detalles</a>
+          <a class="btn primary" href="#lead">Quiero este plan</a>
+        </div>
+      </article>
+
+      <article class="card card--big">
+        <div class="card-overlay" aria-hidden="true"></div>
+        <h3>Plan en casa</h3>
+        <p>Rutinas efectivas con poco equipo y progresión real.</p>
+
+        <ul class="card-list">
+          <li>30–45 min</li>
+          <li>Progresión semanal</li>
+          <li>Opciones por nivel</li>
+        </ul>
+
+        <div class="card-actions">
+          <a class="btn ghost" href="#detalle-casa">Detalles</a>
+          <a class="btn primary" href="#lead">Quiero este plan</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!--Metodología-->
+  <section id="metodologia" class="section">
+    <div class="section-head">
+      <h2 class="section-title">Detalles y <span class="accent">metodología</span></h2>
+      <p class="section-subtitle">Qué incluye, cómo se mide el progreso y cómo se ajusta el plan.</p>
+    </div>
+
+    <div class="feature-grid feature-grid--2">
+      <article id="detalle-grasa" class="feature">
+        <h3>Pérdida de grasa</h3>
+        <p>Enfoque en adherencia y eficiencia: fuerza + acondicionamiento sin sobrecargarte.</p>
+        <ul>
+          <li>Sesiones por bloques (calentamiento / principal / final)</li>
+          <li>Progresión semanal por métricas (reps, carga, tiempo)</li>
+          <li>Check-in y ajustes del plan</li>
+        </ul>
+      </article>
+
+      <article id="detalle-hipertrofia" class="feature">
+        <h3>Hipertrofia</h3>
+        <p>Construcción muscular con técnica y control. Menos azar, más sistema.</p>
+        <ul>
+          <li>Volumen inteligente (series efectivas)</li>
+          <li>Control de intensidad (RIR/RPE)</li>
+          <li>Deload cuando aplica</li>
+        </ul>
+      </article>
+
+      <article id="detalle-funcional" class="feature">
+        <h3>Funcional</h3>
+        <p>Un cuerpo que rinde: movilidad, potencia y resistencia real.</p>
+        <ul>
+          <li>Bloques de movilidad guiada</li>
+          <li>Trabajo de potencia (saltos, kettlebells)</li>
+          <li>Resistencia con intención</li>
+        </ul>
+      </article>
+
+      <article id="detalle-casa" class="feature">
+        <h3>Plan en casa</h3>
+        <p>Para cuando el tiempo es limitado, pero el estándar se mantiene alto.</p>
+        <ul>
+          <li>Rutinas por tiempo y objetivo</li>
+          <li>Progresión semanal</li>
+          <li>Opciones por nivel</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="cta-band">
+      <div>
+        <h3 class="cta-title">¿Lista para una rutina con estructura?</h3>
+        <p class="cta-sub">Solicita asesoría y te recomendamos el plan ideal.</p>
+      </div>
+      <a class="btn primary" href="#lead">Agendar ahora</a>
+    </div>
+  </section>
+
+  <!--Contacto-->
+  <section id="lead" class="section">
+    <div class="section-head">
+      <h2 class="section-title">Solicitar <span class="accent">asesoría</span></h2>
+      <p class="section-subtitle">Te recomendamos el servicio ideal según tu objetivo.</p>
+    </div>
+
+    <div class="contact">
+      <form class="form">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" type="text" placeholder="Tu nombre" required />
+
+        <label for="correo">Correo</label>
+        <input id="correo" type="email" placeholder="tucorreo@email.com" required />
+
+        <label for="objetivo">Objetivo</label>
+        <select id="objetivo" required>
+          <option value="">Selecciona uno</option>
+          <option value="grasa">Pérdida de grasa</option>
+          <option value="hipertrofia">Hipertrofia</option>
+          <option value="funcional">Funcional</option>
+          <option value="casa">Plan en casa</option>
+        </select>
+
+        <button class="btn primary" type="submit">Enviar solicitud</button>
+      </form>
+
+      <div class="contact-card">
+        <h3>Ubicación</h3>
+        <p>León, Gto.</p>
+
+        <h3>Horario</h3>
+        <p>L–V 6:00–22:00 • S–D 8:00–20:00</p>
+
+        <h3>WhatsApp</h3>
+        <p>+52 477 000 0000</p>
+
+        <div class="contact-actions">
+          <button class="btn ghost w-full" type="button" data-open-support>Soporte</button>
+          <a class="btn ghost w-full" href="index.html#planes">Ver planes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 LAND FIT.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

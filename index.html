@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LAND FIT | Gimnasio Premium</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!--Support Modal-->
+  <div class="modal" id="supportModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="supportTitle">
+      <div class="modal-head">
+        <h3 id="supportTitle">Soporte</h3>
+        <button class="icon-btn" type="button" aria-label="Cerrar" data-close-modal>✕</button>
+      </div>
+
+      <p class="modal-sub">
+        Déjanos tu mensaje y te contactamos lo antes posible.
+      </p>
+
+      <form class="form form--compact">
+        <label for="s-nombre">Nombre</label>
+        <input id="s-nombre" type="text" placeholder="Tu nombre" required />
+
+        <label for="s-correo">Correo</label>
+        <input id="s-correo" type="email" placeholder="tucorreo@email.com" required />
+
+        <label for="s-mensaje">Mensaje</label>
+        <textarea id="s-mensaje" rows="4" placeholder="¿En qué te ayudamos?" required></textarea>
+
+        <button class="btn primary" type="submit">Enviar</button>
+      </form>
+
+      <p class="modal-note">
+        Horario de atención: L–V 9:00–18:00
+      </p>
+    </div>
+  </div>
+
+  <header class="header" id="top">
+    <nav class="nav">
+      <a class="brand" href="index.html" aria-label="Ir a inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">LAND <strong>FIT</strong></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" data-nav-toggle>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-links" data-nav-links>
+        <li><a href="#inicio" class="nav-link" aria-current="page">Inicio</a></li>
+        <li><a href="#instalaciones" class="nav-link">Instalaciones</a></li>
+        <li><a href="#horarios" class="nav-link">Horarios</a></li>
+        <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+        <li><a href="#planes" class="nav-link">Planes</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-link nav-support" type="button" data-open-support>Soporte</button>
+        <a class="nav-cta" href="#contacto">Inscribirme</a>
+      </div>
+    </nav>
+
+    <main id="inicio" class="hero">
+      <div class="hero-left">
+        <p class="pill">Gimnasio premium • Fuerza • Rendimiento</p>
+
+        <h1 class="hero-title">
+          Cumple tus <span class="accent">Objetivos Fitness</span>
+          <br />con <span class="muted">LAND FIT</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Instalaciones de alto nivel, equipo completo y programas diseñados para quienes se toman
+          el entrenamiento en serio.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="servicios.html">Ver servicios</a>
+          <a class="btn ghost" href="#planes">Ver planes</a>
+          <button class="btn ghost" type="button" data-open-support>Soporte</button>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <p class="stat-value">96%</p>
+            <p class="stat-label">Satisfacción</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">+5</p>
+            <p class="stat-label">Años de experiencia</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">+800</p>
+            <p class="stat-label">Miembros activos</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">24/7</p>
+            <p class="stat-label">Acceso (Premium)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <img
+            class="hero-img"
+            src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=1400&q=70"
+            alt="Persona entrenando con mancuernas en un gimnasio"
+          />
+          <div class="hero-ring" aria-hidden="true"></div>
+          <div class="hero-badge">
+            <p class="badge-title">Coach On-Demand</p>
+            <p class="badge-sub">Rutinas guiadas y progresión</p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </header>
+
+  <!--Instalaciones-->
+  <section id="instalaciones" class="section">
+    <div class="section-head">
+      <h2 class="section-title">Instalaciones <span class="accent">Premium</span></h2>
+      <p class="section-subtitle">
+        Diseño, comodidad y equipo completo. Todo pensado para entrenar con enfoque y constancia.
+      </p>
+    </div>
+
+    <div class="feature-grid feature-grid--2">
+      <article class="feature">
+        <h3>Zona de fuerza</h3>
+        <p>Racks, mancuernas completas y estaciones para progresión real.</p>
+        <ul>
+          <li>Pesos libres + máquinas</li>
+          <li>Áreas amplias</li>
+          <li>Ambiente premium</li>
+        </ul>
+      </article>
+
+      <article class="feature">
+        <h3>Cardio inteligente</h3>
+        <p>Cardio para rendimiento, pérdida de grasa y acondicionamiento.</p>
+        <ul>
+          <li>Bandas + escaladora</li>
+          <li>Calentamientos guiados</li>
+          <li>Sesiones eficientes</li>
+        </ul>
+      </article>
+
+      <article class="feature">
+        <h3>Regaderas y lockers</h3>
+        <p>Entrena antes o después del trabajo sin complicarte.</p>
+        <ul>
+          <li>Regaderas</li>
+          <li>Lockers</li>
+          <li>Áreas limpias</li>
+        </ul>
+      </article>
+
+      <article class="feature">
+        <h3>Wi-Fi y lounge</h3>
+        <p>Espacio cómodo para organizar tu día.</p>
+        <ul>
+          <li>Wi-Fi</li>
+          <li>Área de descanso</li>
+          <li>Zona de estiramiento</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!--Horarios-->
+  <section id="horarios" class="section">
+    <div class="section-head">
+      <h2 class="section-title">Horarios <span class="accent">y acceso</span></h2>
+      <p class="section-subtitle">Entrena con libertad. Sin fricción. Con estructura.</p>
+    </div>
+
+    <div class="cards cards--2">
+      <article class="card card--big">
+        <div class="card-overlay" aria-hidden="true"></div>
+        <h3>Horario general</h3>
+        <p>Ideal para rutina constante con flexibilidad.</p>
+        <ul class="card-list">
+          <li>L–V: 6:00–22:00</li>
+          <li>S–D: 8:00–20:00</li>
+          <li>Días festivos: horario reducido</li>
+        </ul>
+        <div class="card-actions">
+          <a class="btn ghost" href="#contacto">Preguntar disponibilidad</a>
+          <a class="btn primary" href="#planes">Ver planes</a>
+        </div>
+      </article>
+
+      <article class="card card--big">
+        <div class="card-overlay" aria-hidden="true"></div>
+        <h3>Acceso Premium</h3>
+        <p>Para quien entrena temprano o tarde.</p>
+        <ul class="card-list">
+          <li>Acceso 24/7 (Elite)</li>
+          <li>Control por membresía</li>
+          <li>Soporte por WhatsApp</li>
+        </ul>
+        <div class="card-actions">
+          <button class="btn ghost" type="button" data-open-support>Soporte</button>
+          <a class="btn primary" href="#contacto">Inscribirme</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!--Servicios-->
+  <section id="servicios-preview" class="section">
+    <div class="section-head">
+      <h2 class="section-title">Servicios <span class="accent">destacados</span></h2>
+      <p class="section-subtitle">Vista rápida. Entra a la página de servicios para el detalle completo.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-overlay" aria-hidden="true"></div>
+        <h3>Pérdida de grasa</h3>
+        <p>Fuerza + acondicionamiento para recomposición corporal.</p>
+        <a class="card-link" href="servicios.html#catalogo">Ver más →</a>
+      </article>
+
+      <article class="card">
+        <div class="card-overlay" aria-hidden="true"></div>
+        <h3>Hipertrofia</h3>
+        <p>Volumen y progresión con control de técnica.</p>
+        <a class="card-link" href="servicios.html#catalogo">Ver más →</a>
+      </article>
+
+      <article class="card">
+        <div class="card-overlay" aria-hidden="true"></div>
+        <h3>Funcional</h3>
+        <p>Movilidad, potencia y rendimiento real.</p>
+        <a class="card-link" href="servicios.html#catalogo">Ver más →</a>
+      </article>
+
+      <article class="card">
+        <div class="card-overlay" aria-hidden="true"></div>
+        <h3>Plan en casa</h3>
+        <p>Rutinas efectivas con progresión semanal.</p>
+        <a class="card-link" href="servicios.html#catalogo">Ver más →</a>
+      </article>
+    </div>
+
+    <div class="cta-band">
+      <div>
+        <h3 class="cta-title">¿Quieres ver el detalle completo?</h3>
+        <p class="cta-sub">Incluye metodología, objetivos y solicitud de asesoría.</p>
+      </div>
+      <a class="btn primary" href="servicios.html">Ir a Servicios</a>
+    </div>
+  </section>
+
+  <!--Planes-->
+  <section id="planes" class="section">
+    <div class="section-head">
+      <h2 class="section-title">Planes <span class="accent">LAND FIT</span></h2>
+      <p class="section-subtitle">Precios claros. Beneficios reales.</p>
+    </div>
+
+    <div class="pricing">
+      <article class="price-card">
+        <p class="price-tier">Básico</p>
+        <p class="price">$399 <span>/mes</span></p>
+        <ul class="price-list">
+          <li>Acceso a piso</li>
+          <li>Rutina inicial</li>
+          <li>Horario general</li>
+        </ul>
+        <a class="btn primary w-full" href="#contacto">Elegir</a>
+      </article>
+
+      <article class="price-card highlight">
+        <p class="price-tier">Premium</p>
+        <p class="price">$599 <span>/mes</span></p>
+        <ul class="price-list">
+          <li>Acceso total</li>
+          <li>Plan personalizado</li>
+          <li>Revisión mensual</li>
+        </ul>
+        <a class="btn primary w-full" href="#contacto">Elegir</a>
+      </article>
+
+      <article class="price-card">
+        <p class="price-tier">Elite</p>
+        <p class="price">$899 <span>/mes</span></p>
+        <ul class="price-list">
+          <li>Acceso total</li>
+          <li>Coaching 1:1</li>
+          <li>Acceso 24/7</li>
+        </ul>
+        <a class="btn primary w-full" href="#contacto">Elegir</a>
+      </article>
+    </div>
+  </section>
+
+  <!--Contacto-->
+  <section id="contacto" class="section">
+    <div class="section-head">
+      <h2 class="section-title">Contacto <span class="accent">LAND FIT</span></h2>
+      <p class="section-subtitle">Te respondemos rápido. Agenda tu visita.</p>
+    </div>
+
+    <div class="contact">
+      <form class="form">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" type="text" placeholder="Tu nombre completo" required />
+
+        <label for="correo">Correo</label>
+        <input id="correo" type="email" placeholder="tucorreo@email.com" required />
+
+        <label for="plan">Plan</label>
+        <select id="plan" required>
+          <option value="basico">Básico</option>
+          <option value="premium">Premium</option>
+          <option value="elite">Elite</option>
+        </select>
+
+        <button class="btn primary" type="submit">Enviar</button>
+      </form>
+
+      <div class="contact-card">
+        <h3>Ubicación</h3>
+        <p>León, Gto.</p>
+
+        <h3>Horario</h3>
+        <p>L–V 6:00–22:00 • S–D 8:00–20:00</p>
+
+        <h3>WhatsApp</h3>
+        <p>+52 477 000 0000</p>
+
+        <div class="contact-actions">
+          <button class="btn ghost w-full" type="button" data-open-support>Soporte</button>
+          <a class="btn ghost w-full" href="servicios.html">Ver servicios</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 LAND FIT.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
